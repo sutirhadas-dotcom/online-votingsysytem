@@ -1,0 +1,66 @@
+<html>
+     <head>
+        <title>ONLINE VOTING system REGISTRATION </title>
+        <link rel="stylesheet" href="../CSS/stylesheet.css">
+     </head>
+       <body>
+        <style>
+             #address{
+                width: 42%;
+             }
+            #imagepath{
+               border: 2px solid black; 
+               border-radius: 5px;
+               padding:10px ;
+               width: 42%;
+               
+            }
+        #role{
+            border: 2px solid black; 
+               border-radius: 5px;
+               padding:10px ;
+               width: 42%;
+        }
+        #role select{
+             border-radius: 5px;
+               padding:10px ;
+        }
+
+    
+
+        </style>
+        <center>
+        <h1>ONLINE VOTING SYSTEM</h1>
+        <hr>
+        <div id="bodysection">
+        <h3>REGISTRATION</h3>
+        <form action="../api/register.php" method="POST" enctype="multipart/form-data">
+            <input type="text" name="name"placeholder="Enter name">
+            <input type="number" name="mobile"placeholder="Enter mobile"><br><br>
+            <input type="password" name="password"placeholder="Enter password">
+            <input type="password" name="cpassword"placeholder="Enter Confrom password"><br><br>
+            <input id="address" type="text" name="address"placeholder="Enter Address"><br><br>
+            
+            <div id="imagepart">
+                  Upload image:<input type="file" name="photo">
+            </div>
+            <br>
+            <div id="role">
+Select Your Role :<select name="role" >
+                <option value="1">VOTER</option>
+                <option value="2">PARTY</option>
+            </select>
+            </div>
+            
+            <br>
+            <button style="padding: 10px;
+                           border-radius: 5px ; 
+                        background-color: blue;
+                      color: aliceblue;">Register</button><br><br>
+           Already User? <a href="../index.html">Login here</a>
+        </form>   
+        </div> 
+        </center>
+        </body>
+    
+</html>
